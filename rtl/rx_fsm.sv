@@ -1,6 +1,8 @@
-import transceiver_pkg::*;
 
-module rx_fsm (
+
+module rx_fsm
+  import transceiver_pkg::*;
+(
     input  logic [CODEWORD_W-1:0] rx_link,
     input  logic                  clock,
     input  logic                  rst_n,
