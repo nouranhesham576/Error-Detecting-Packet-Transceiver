@@ -10,8 +10,8 @@ module rx_checker
   logic [PARITY_W-1:0] SYNDROME;
 
   hamming_parity hamming (
-      rx_link_in[CODEWORD_W-1:4],
-      out_from_hamming
+      .data  (rx_link_in[CODEWORD_W-1:4]),
+      .parity(out_from_hamming)
   );
   logic hdr_match;
 

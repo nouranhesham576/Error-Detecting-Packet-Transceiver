@@ -11,7 +11,7 @@ module rx_fsm
     input  logic                  syn_ok,
     output logic [    DATA_W-1:0] rx_data,
     output logic                  rx_valid,
-    output logic                  rx_RX_ERROR
+    output logic                  rx_ERROR
 );
 
 
@@ -75,7 +75,7 @@ module rx_fsm
             rx_valid <= 1'b1;
             rx_data  <= rx_link[CODEWORD_W-1:4];  // Data bits [14:4]
           end else begin
-            rx_RX_ERROR <= 1'b1;
+            rx_ERROR <= 1'b1;
           end
         end
         default: ;
