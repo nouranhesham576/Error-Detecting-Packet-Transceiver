@@ -1,8 +1,11 @@
-module rx_top(
+module rx_top
+  import transceiver_pkg::*;
+
+(
     input logic [CODEWORD_W-1:0] rx_link_in,
     input clock, rst_n,
     output logic [DATA_W-1:0] rx_data,
-    output logic rx_valid, rx_error,
+    output logic rx_valid, rx_error
 );
 
 logic hdr_ok, hdr_err, syn_ok;
