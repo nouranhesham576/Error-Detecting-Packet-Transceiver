@@ -1,5 +1,3 @@
-
-
 module rx_fsm
   import transceiver_pkg::*;
 (

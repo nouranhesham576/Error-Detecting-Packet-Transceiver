@@ -1,4 +1,3 @@
-
 module hamming_parity
   import transceiver_pkg::*;
 (
