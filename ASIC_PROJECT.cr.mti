@@ -1,0 +1,89 @@
+D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/hamming_parity.sv {0 {vlog -work work -vopt -sv -stats=none D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/hamming_parity.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module hamming_parity
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/hamming_parity.sv(2): (vlog-13006) Could not find the package (transceiver_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/hamming_parity.sv(4): (vlog-2730) Undefined variable: 'DATA_W'.
+** Error (suppressible): D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/hamming_parity.sv(4): (vlog-2388) 'data' already declared in this scope (hamming_parity) at D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/hamming_parity.sv(4).
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/hamming_parity.sv(5): (vlog-2730) Undefined variable: 'PARITY_W'.
+** Error (suppressible): D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/hamming_parity.sv(6): (vlog-2388) 'parity' already declared in this scope (hamming_parity) at D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/hamming_parity.sv(5).
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/hamming_parity.sv(4): (vlog-13294) Identifier must be declared with a port mode: data.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/hamming_parity.sv(5): (vlog-13294) Identifier must be declared with a port mode: parity.
+
+} {4.0 6.0 7.0 8.0 9.0 11.0} {}} D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_fsm.sv {0 {vlog -work work -vopt -sv -stats=none D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_fsm.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_fsm.sv(1): (vlog-13006) Could not find the package (transaction_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_fsm.sv(6): (vlog-2730) Undefined variable: 'DWIDTH'.
+** Error (suppressible): D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_fsm.sv(6): (vlog-2388) 'tx_data' already declared in this scope (tx_fsm) at D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_fsm.sv(6).
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_fsm.sv(6): (vlog-13294) Identifier must be declared with a port mode: tx_data.
+
+} {3.0 5.0 6.0 7.0} {}} D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_checker.sv {0 {vlog -work work -vopt -sv -stats=none D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_checker.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module rx_checker
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_checker.sv(2): (vlog-13006) Could not find the package (transceiver_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_checker.sv(4): (vlog-2730) Undefined variable: 'CODEWORD_W'.
+** Error (suppressible): D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_checker.sv(4): (vlog-2388) 'rx_link_in' already declared in this scope (rx_checker) at D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_checker.sv(4).
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_checker.sv(9): (vlog-2730) Undefined variable: 'PARITY_W'.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_checker.sv(20): (vlog-2730) Undefined variable: 'HDR_WORD'.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_checker.sv(4): (vlog-13294) Identifier must be declared with a port mode: rx_link_in.
+
+} {4.0 6.0 7.0 10.0} {}} D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_top.sv {0 {vlog -work work -vopt -sv -stats=none D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_top.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_top.sv(1): (vlog-13006) Could not find the package (transaction_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_top.sv(6): (vlog-2730) Undefined variable: 'DWIDTH'.
+** Error (suppressible): D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_top.sv(6): (vlog-2388) 'data_in' already declared in this scope (tx_top) at D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_top.sv(6).
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_top.sv(8): (vlog-2730) Undefined variable: 'CODEWORD_W'.
+** Error (suppressible): D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_top.sv(9): (vlog-2388) 'tx_link_out' already declared in this scope (tx_top) at D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_top.sv(8).
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_top.sv(12): (vlog-2730) Undefined variable: 'PARITY_W'.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_top.sv(6): (vlog-13294) Identifier must be declared with a port mode: data_in.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/tx_top.sv(8): (vlog-13294) Identifier must be declared with a port mode: tx_link_out.
+
+} {3.0 5.0 6.0 7.0 8.0 11.0} {}} D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_fsm.sv {0 {vlog -work work -vopt -sv -stats=none D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_fsm.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module rx_fsm
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_fsm.sv(2): (vlog-13006) Could not find the package (transceiver_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_fsm.sv(4): (vlog-2730) Undefined variable: 'CODEWORD_W'.
+** Error (suppressible): D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_fsm.sv(4): (vlog-2388) 'rx_link' already declared in this scope (rx_fsm) at D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_fsm.sv(4).
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_fsm.sv(10): (vlog-2730) Undefined variable: 'DATA_W'.
+** Error (suppressible): D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_fsm.sv(10): (vlog-2388) 'rx_data' already declared in this scope (rx_fsm) at D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_fsm.sv(10).
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_fsm.sv(4): (vlog-13294) Identifier must be declared with a port mode: rx_link.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_fsm.sv(10): (vlog-13294) Identifier must be declared with a port mode: rx_data.
+
+} {4.0 6.0 7.0 8.0 9.0 11.0} {}} D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_pkg.sv {1 {vlog -work work -vopt -sv -stats=none D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_pkg.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package transceiver_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_top.sv {0 {vlog -work work -vopt -sv -stats=none D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_top.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module rx_top
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_top.sv(2): (vlog-13006) Could not find the package (transceiver_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_top.sv(5): (vlog-2730) Undefined variable: 'CODEWORD_W'.
+** Error (suppressible): D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_top.sv(5): (vlog-2388) 'rx_link_in' already declared in this scope (rx_top) at D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_top.sv(5).
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_top.sv(7): (vlog-2730) Undefined variable: 'DATA_W'.
+** Error (suppressible): D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_top.sv(7): (vlog-2388) 'rx_data' already declared in this scope (rx_top) at D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_top.sv(7).
+** Error: (vlog-13069) D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_top.sv(16): near "rx_data": syntax error, unexpected IDENTIFIER, expecting .* or '.'.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_top.sv(5): (vlog-13294) Identifier must be declared with a port mode: rx_link_in.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/rx_top.sv(7): (vlog-13294) Identifier must be declared with a port mode: rx_data.
+
+} {4.0 6.0 7.0 8.0 9.0 12.0} {}} D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_top.sv {0 {vlog -work work -vopt -sv -stats=none D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_top.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_top.sv(1): (vlog-13006) Could not find the package (transaction_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_top.sv(6): (vlog-2730) Undefined variable: 'DWIDTH'.
+** Error (suppressible): D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_top.sv(6): (vlog-2388) 'tx_data' already declared in this scope (transceiver_top) at D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_top.sv(6).
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_top.sv(7): (vlog-2730) Undefined variable: 'CODEWORD_W'.
+** Error (suppressible): D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_top.sv(7): (vlog-2388) 'rx_link_in' already declared in this scope (transceiver_top) at D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_top.sv(7).
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_top.sv(6): (vlog-13294) Identifier must be declared with a port mode: tx_data.
+** Error: D:/Asic_project/Error-Detecting-Packet-Transceiver/rtl/transceiver_top.sv(7): (vlog-13294) Identifier must be declared with a port mode: rx_link_in.
+
+} {3.0 5.0 6.0 7.0 8.0 10.0} {}} D:/Asic_project/Error-Detecting-Packet-Transceiver/tb/tb_top.sv {1 {vlog -work work -vopt -sv -stats=none D:/Asic_project/Error-Detecting-Packet-Transceiver/tb/tb_top.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package tb_top_sv_unit
+-- Importing package transceiver_pkg
+-- Compiling module tb_top
+
+Top level modules:
+	tb_top
+
+} {} {}}

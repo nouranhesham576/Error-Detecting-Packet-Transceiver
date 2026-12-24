@@ -51,11 +51,11 @@ module rx_fsm
   always @(posedge clock or negedge rst_n) begin
     if (!rst_n) begin
       rx_valid <= 1'b0;
-      rx_RX_ERROR <= 1'b0;
-      rx_data <= '0;
+      rx_ERROR <= 1'b0;
+      rx_data  <= '0;
     end else begin
       rx_valid <= 1'b0;
-      rx_RX_ERROR <= 1'b0;
+      rx_ERROR <= 1'b0;
 
       case (cs)
         RX_IDLE: begin
@@ -63,7 +63,7 @@ module rx_fsm
             if (hdr_ok) begin
               rx_valid <= 1'b1;
             end else if (hdr_err) begin
-              rx_RX_ERROR <= 1'b1;
+              rx_ERROR <= 1'b1;
             end
           end
         end
