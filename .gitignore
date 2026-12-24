@@ -1,8 +1,0 @@
-# QuestaSim / ModelSim waveform & simulation artifacts
-*.wlf
-wlft*
-transcript
-work/
-*.cr.mti
-*.mpf
-*.vstf
