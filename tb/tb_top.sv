@@ -53,8 +53,9 @@ initial begin
     repeat (3) @(negedge clk);
     rst_n = 1;
     @(negedge clk);
+    
 
-
+     //test each then go to idle mno back-to-back transmission 
     // Run each vector from MATLAB
     while ($fscanf(fd, "%h %h %h %h %b %b %b\n",
                    v_data, v_hdr_mask, v_pay_mask, v_pay_cw,

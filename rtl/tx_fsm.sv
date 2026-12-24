@@ -60,7 +60,7 @@ end
 always @(posedge clk, negedge rst_n) begin
     if (!rst_n) 
         payload_reg<=0;
-    else if (tx_start == 1) begin
+    else if (tx_start == 1 && (CS == TX_IDLE || CS == TX_PAYLOAD)) begin
         payload_reg<=tx_data;
     end  
 end
