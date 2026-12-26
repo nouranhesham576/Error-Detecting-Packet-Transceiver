@@ -1,0 +1,50 @@
+Warning: Some timing arcs have been disabled for breaking timing loops
+	or because of constant propagation. Use the 'report_disable_timing'
+	command to get the list of these disabled timing arcs. (PTE-003)
+Information: Checking 'no_input_delay'.
+Information: Checking 'no_driving_cell'.
+Warning: There are 29 ports with parasitics but with no driving cell.
+
+Ports
+------------------------------------------------------------
+clk
+rst_n
+rx_link_in[0]
+rx_link_in[1]
+rx_link_in[2]
+rx_link_in[3]
+rx_link_in[4]
+rx_link_in[5]
+rx_link_in[6]
+rx_link_in[7]
+rx_link_in[8]
+rx_link_in[9]
+rx_link_in[10]
+rx_link_in[11]
+rx_link_in[12]
+rx_link_in[13]
+rx_link_in[14]
+tx_data[0]
+tx_data[1]
+tx_data[2]
+tx_data[3]
+tx_data[4]
+tx_data[5]
+tx_data[6]
+tx_data[7]
+tx_data[8]
+tx_data[9]
+tx_data[10]
+tx_start
+
+Information: Checking 'unconstrained_endpoints'.
+Information: Checking 'unexpandable_clocks'.
+Information: Checking 'latch_fanout'.
+Information: Checking 'no_clock'.
+Information: Checking 'partial_input_delay'.
+Information: Checking 'generic'.
+Information: Checking 'loops'.
+Information: Checking 'generated_clocks'.
+Information: Checking 'pulse_clock_non_pulse_clock_merge'.
+Information: Checking 'pll_configuration'.
+0

@@ -1,0 +1,162 @@
+
+                            Formality (R)
+                Version G-2012.06-SP2 -- Aug 23, 2012
+              Copyright (c) 1988-2018 by Synopsys, Inc.
+                         ALL RIGHTS RESERVED
+
+This program is proprietary and confidential information of Synopsys, Inc.
+and may be used and disclosed only as authorized in a license agreement
+controlling such use and disclosure.
+
+  ** Highlights of Formality 2012.06 **
+   - Faster runtime for RTL-to-gate verifications
+   - GUI enhancements: Loop Highlighting; Viewing Arbitrary Cones
+   - New UPF features: report_upf; load_upf into a black-box
+
+   * Please refer to the Formality Release Notes for details and additional enhancements
+
+
+Build: 2415091
+Hostname: localhost.localdomain (RHEL64)
+Current time: Mon Dec 17 11:44:30 2018
+
+Loading db file '/usr/synopsys/Formality/libraries/syn/gtech.db'
+set design transceiver_top
+transceiver_top
+set hdlin_sverilog_std 2009
+2009
+set_app_var search_path ". /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM"
+. /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM
+read_db -technology_library [list NangateOpenCellLibrary_ss0p95v125c.db]
+Loading db file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95v125c.db'
+1
+set_svf ../syn/output/${design}.svf
+SVF set to '../syn/output/transceiver_top.svf'.
+1
+read_sverilog -container r {../rtl/transceiver_pkg.sv ../rtl/hamming_parity.sv ../rtl/tx_fsm.sv ../rtl/tx_top.sv ../rtl/rx_checker.sv ../rtl/rx_fsm.sv ../rtl/rx_top.sv ../rtl/transceiver_top.sv}
+No target library specified, default is WORK
+Loading verilog file '/home/ahesham/ASIC_Project/rtl/transceiver_pkg.sv'
+Loading verilog file '/home/ahesham/ASIC_Project/rtl/hamming_parity.sv'
+Loading verilog file '/home/ahesham/ASIC_Project/rtl/tx_fsm.sv'
+Loading verilog file '/home/ahesham/ASIC_Project/rtl/tx_top.sv'
+Loading verilog file '/home/ahesham/ASIC_Project/rtl/rx_checker.sv'
+Loading verilog file '/home/ahesham/ASIC_Project/rtl/rx_fsm.sv'
+Loading verilog file '/home/ahesham/ASIC_Project/rtl/rx_top.sv'
+Loading verilog file '/home/ahesham/ASIC_Project/rtl/transceiver_top.sv'
+Current container set to 'r'
+1
+set_top r:/WORK/${design}
+Setting top design to 'r:/WORK/transceiver_top'
+Status:   Elaborating design transceiver_top   ...  
+Status:   Elaborating design tx_top   ...  
+Status:   Elaborating design tx_fsm   ...  
+Status:   Elaborating design hamming_parity   ...  
+Status:   Elaborating design rx_top   ...  
+Status:   Elaborating design rx_checker   ...  
+Status:   Elaborating design rx_fsm   ...  
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  118 unlinked power cell(s) with no power down functions on outputs.
+Warning:  29 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'r:/WORK/transceiver_top'
+Reference design set to 'r:/WORK/transceiver_top'
+1
+read_verilog -container i ../syn/output/${design}.v
+No target library specified, default is WORK
+Loading verilog file '/home/ahesham/ASIC_Project/syn/output/transceiver_top.v'
+Current container set to 'i'
+1
+set_top i:/WORK/${design}
+Setting top design to 'i:/WORK/transceiver_top'
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  118 unlinked power cell(s) with no power down functions on outputs.
+Warning:  29 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'i:/WORK/transceiver_top'
+Implementation design set to 'i:/WORK/transceiver_top'
+1
+match
+Reference design is 'r:/WORK/transceiver_top'
+Implementation design is 'i:/WORK/transceiver_top'
+Status:  Checking designs...
+Status:  Building verification models...
+Status:  Processing Guide Commands...
+Status:  Generating datapath components ...
+Status:  Qualifying datapath components ...
+Status:  Datapath qualification complete.
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected  Unsupported  Unprocessed  Total
+----------------------------------------------------------------------------
+change_names        :          3          0          0          0          3
+environment         :          3          0          0          0          3
+instance_map        :          6          0          0          0          6
+mark                :          6          0          0          0          6
+uniquify            :          2          0          0          0          2
+
+SVF files read:
+  ../syn/output/transceiver_top.svf
+
+SVF files produced:
+  formality_svf/
+    svf.txt
+****************************************************************************
+
+Status:  Matching...
+    
+*********************************** Matching Results ***********************************    
+ 57 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 29 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+1
+verify
+Reference design is 'r:/WORK/transceiver_top'
+Implementation design is 'i:/WORK/transceiver_top'
+    
+*********************************** Matching Results ***********************************    
+ 57 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 29 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+Status:  Verifying...
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+----------------------
+ Reference design: r:/WORK/transceiver_top
+ Implementation design: i:/WORK/transceiver_top
+ 57 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0      29      28       0      57
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1
+report_status > formality_verification_result.rpt
+Information: Defining new variable 'design'. (CMD-041)
+fm_shell (verify)> 
+Maximum memory usage for this session: 263352 KB
+CPU usage for this session: 4.73 seconds
+Current time: Mon Dec 17 11:44:33 2018
+Elapsed time: 3 seconds
+
+Thank you for using Formality (R)!

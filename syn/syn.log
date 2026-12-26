@@ -1,0 +1,460 @@
+
+                      Design Compiler Graphical
+                            DC Ultra (TM)
+                             DFTMAX (TM)
+                         Power Compiler (TM)
+                           DesignWare (R)
+                           DC Expert (TM)
+                         Design Vision (TM)
+                          HDL Compiler (TM)
+                         VHDL Compiler (TM)
+                            DFT Compiler
+                        Library Compiler (TM)
+                         Design Compiler(R)
+
+          Version G-2012.06-SP2 for RHEL64 -- Aug 31, 2012
+               Copyright (c) 1988-2012 Synopsys, Inc.
+
+This software and the associated documentation are confidential and 
+proprietary to Synopsys, Inc. Your use or disclosure of this software 
+is subject to the terms and conditions of a written license agreement 
+between you, or your company, and Synopsys, Inc.
+
+Initializing...
+# Other corners tried :
+# set corner ss0p95vn40c
+# set period 1.68
+# set corner tt1p1v25c
+# set period 1.75
+# set corner ff1p25v0c
+# set period 1.46
+# set corner ff1p25vn40c
+# set period 1.35
+# Final run: worst corner
+set corner ss0p95v125c
+ss0p95v125c
+set period 3.42
+3.42
+set lib_path /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM
+/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM
+set_app_var search_path ". $lib_path"
+. /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM
+set_app_var target_library "NangateOpenCellLibrary_$corner.db"
+NangateOpenCellLibrary_ss0p95v125c.db
+set_app_var link_library "* NangateOpenCellLibrary_$corner.db"
+* NangateOpenCellLibrary_ss0p95v125c.db
+set design transceiver_top
+transceiver_top
+sh mkdir -p report output
+set_svf output/${design}.svf
+1
+sh mkdir -p work
+define_design_lib work -path ./work
+1
+set_app_var hdlin_sverilog_std 2009
+2009
+analyze -library work -format sverilog ../rtl/transceiver_pkg.sv
+Running PRESTO HDLC
+Compiling source file ../rtl/transceiver_pkg.sv
+Presto compilation completed successfully.
+Loading db file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95v125c.db'
+1
+analyze -library work -format sverilog ../rtl/hamming_parity.sv
+Running PRESTO HDLC
+Compiling source file ../rtl/hamming_parity.sv
+Presto compilation completed successfully.
+1
+analyze -library work -format sverilog ../rtl/tx_fsm.sv
+Running PRESTO HDLC
+Compiling source file ../rtl/tx_fsm.sv
+Presto compilation completed successfully.
+1
+analyze -library work -format sverilog ../rtl/tx_top.sv
+Running PRESTO HDLC
+Compiling source file ../rtl/tx_top.sv
+Presto compilation completed successfully.
+1
+analyze -library work -format sverilog ../rtl/rx_checker.sv
+Running PRESTO HDLC
+Compiling source file ../rtl/rx_checker.sv
+Presto compilation completed successfully.
+1
+analyze -library work -format sverilog ../rtl/rx_fsm.sv
+Running PRESTO HDLC
+Compiling source file ../rtl/rx_fsm.sv
+Presto compilation completed successfully.
+1
+analyze -library work -format sverilog ../rtl/rx_top.sv
+Running PRESTO HDLC
+Compiling source file ../rtl/rx_top.sv
+Presto compilation completed successfully.
+1
+analyze -library work -format sverilog ../rtl/transceiver_top.sv
+Running PRESTO HDLC
+Compiling source file ../rtl/transceiver_top.sv
+Presto compilation completed successfully.
+1
+elaborate $design -library work
+Loading db file '/usr/synopsys/Design_Compiler/libraries/syn/gtech.db'
+Loading db file '/usr/synopsys/Design_Compiler/libraries/syn/standard.sldb'
+  Loading link library 'NangateOpenCellLibrary_ss0p95v125c'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+Presto compilation completed successfully.
+Elaborated 1 design.
+Current design is now 'transceiver_top'.
+Information: Building the design 'tx_top'. (HDL-193)
+Presto compilation completed successfully.
+Information: Building the design 'rx_top'. (HDL-193)
+Presto compilation completed successfully.
+Information: Building the design 'tx_fsm'. (HDL-193)
+
+Statistics for case statements in always block at line 20 in file
+	'../rtl/tx_fsm.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            21            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine tx_fsm line 15 in file
+		'../rtl/tx_fsm.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|       CS_reg        | Flip-flop |   2   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine tx_fsm line 57 in file
+		'../rtl/tx_fsm.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|   payload_reg_reg   | Flip-flop |  11   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Information: Building the design 'hamming_parity'. (HDL-193)
+Presto compilation completed successfully.
+Information: Building the design 'rx_checker'. (HDL-193)
+Presto compilation completed successfully.
+Information: Building the design 'rx_fsm'. (HDL-193)
+
+Statistics for case statements in always block at line 28 in file
+	'../rtl/rx_fsm.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            30            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 51 in file
+	'../rtl/rx_fsm.sv'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            60            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine rx_fsm line 19 in file
+		'../rtl/rx_fsm.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|       cs_reg        | Flip-flop |   2   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine rx_fsm line 51 in file
+		'../rtl/rx_fsm.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     rx_data_reg     | Flip-flop |  11   |  Y  | N  | Y  | N  | N  | N  | N  |
+|    rx_valid_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|    rx_ERROR_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+1
+current_design $design
+Current design is 'transceiver_top'.
+{transceiver_top}
+link
+
+  Linking design 'transceiver_top'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (7 designs)               /home/ahesham/ASIC_Project/syn/transceiver_top.db, etc
+  NangateOpenCellLibrary_ss0p95v125c (library) /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95v125c.db
+
+1
+check_design
+1
+create_clock -name clk -period $period [get_ports clk]
+1
+set half [expr $period / 2.0]
+1.71
+set_input_delay  $half -clock clk [remove_from_collection [all_inputs] [get_ports clk]]
+1
+set_output_delay $half -clock clk [all_outputs]
+1
+set_clock_uncertainty -setup 0.35 [get_clocks clk]
+1
+set_max_area 0
+1
+check_timing
+Information: Updating graph... (UID-83)
+Information: Updating design information... (UID-85)
+
+Information: Checking generated_clocks...
+
+Information: Checking loops...
+
+Information: Checking no_input_delay...
+
+Information: Checking unconstrained_endpoints...
+
+Information: Checking pulse_clock_cell_type...
+
+Information: Checking no_driving_cell...
+
+Information: Checking partial_input_delay...
+1
+#report_lib NangateOpenCellLibrary_ss0p95vn40c
+#report_design
+compile -map_effort high
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | G-2012.06-DWBB_201206.2 |     *     |
+| Licensed DW Building Blocks        |                         |           |
+============================================================================
+
+
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'rx_fsm'
+  Processing 'hamming_parity_0'
+  Processing 'rx_checker'
+  Processing 'rx_top'
+  Processing 'tx_fsm'
+  Processing 'tx_top'
+  Processing 'transceiver_top'
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+
+  Beginning Mapping Optimizations  (High effort)
+  -------------------------------
+
+   ELAPSED            WORST NEG TOTAL NEG  DESIGN                            
+    TIME      AREA      SLACK     SLACK   RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:02     400.3      0.44       7.3       0.0                          
+    0:00:02     399.8      0.44       7.3       0.0                          
+    0:00:02     399.8      0.44       7.3       0.0                          
+    0:00:02     399.0      0.44       7.2       0.0                          
+    0:00:02     399.0      0.44       7.2       0.0                          
+    0:00:02     399.0      0.44       7.2       0.0                          
+    0:00:02     333.8      0.34       4.7       0.0                          
+    0:00:02     333.8      0.33       4.3       0.0                          
+    0:00:03     333.3      0.32       3.9       0.0                          
+    0:00:03     333.3      0.32       3.9       0.0                          
+    0:00:03     333.8      0.30       3.7       0.0                          
+    0:00:03     333.8      0.30       3.7       0.0                          
+    0:00:03     333.8      0.30       3.7       0.0                          
+    0:00:03     333.8      0.30       3.7       0.0                          
+    0:00:03     333.8      0.30       3.7       0.0                          
+    0:00:03     333.8      0.30       3.7       0.0                          
+    0:00:03     333.8      0.30       3.7       0.0                          
+    0:00:03     333.8      0.30       3.7       0.0                          
+
+
+
+  Beginning Delay Optimization Phase
+  ----------------------------------
+
+   ELAPSED            WORST NEG TOTAL NEG  DESIGN                            
+    TIME      AREA      SLACK     SLACK   RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:03     333.8      0.30       3.7       0.0                          
+    0:00:03     339.4      0.23       3.3       0.0 rx/fsm/rx_ERROR_reg/D    
+    0:00:03     342.1      0.19       2.4       0.0 rx/fsm/rx_ERROR_reg/D    
+    0:00:03     347.9      0.15       1.9       0.0 rx/fsm/rx_ERROR_reg/D    
+    0:00:03     348.5      0.14       1.8       0.0 rx/fsm/rx_ERROR_reg/D    
+    0:00:03     350.1      0.11       1.4       0.0 rx/fsm/rx_ERROR_reg/D    
+    0:00:03     357.0      0.10       1.4       0.0                          
+    0:00:04     355.9      0.06       0.8       0.0 rx/fsm/rx_ERROR_reg/D    
+    0:00:04     363.6      0.05       0.6       0.0 rx/fsm/rx_ERROR_reg/D    
+    0:00:04     364.2      0.04       0.5       0.0 rx/fsm/rx_valid_reg/D    
+    0:00:04     363.6      0.03       0.4       0.0 rx/fsm/rx_ERROR_reg/D    
+    0:00:04     365.2      0.02       0.2       0.0 rx/fsm/rx_valid_reg/D    
+    0:00:04     364.4      0.00       0.0       0.0 rx/fsm/rx_ERROR_reg/D    
+    0:00:04     364.2      0.00       0.0       0.0                          
+    0:00:05     363.1      0.00       0.0       0.0                          
+
+
+  Beginning Area-Recovery Phase  (max_area 0)
+  -----------------------------
+
+   ELAPSED            WORST NEG TOTAL NEG  DESIGN                            
+    TIME      AREA      SLACK     SLACK   RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:05     363.1      0.00       0.0       0.0                          
+    0:00:05     363.1      0.00       0.0       0.0                          
+    0:00:05     363.1      0.00       0.0       0.0                          
+    0:00:05     358.0      0.00       0.0       0.0                          
+    0:00:05     356.4      0.00       0.0       0.0                          
+    0:00:05     355.4      0.00       0.0       0.0                          
+    0:00:05     355.4      0.00       0.0       0.0                          
+    0:00:05     355.4      0.00       0.0       0.0                          
+    0:00:05     355.4      0.00       0.0       0.0                          
+    0:00:05     355.4      0.00       0.0       0.0                          
+    0:00:05     355.4      0.00       0.0       0.0                          
+    0:00:05     352.7      0.00       0.0       0.0                          
+    0:00:05     351.7      0.00       0.0       0.0                          
+    0:00:05     351.7      0.00       0.0       0.0                          
+    0:00:05     351.7      0.00       0.0       0.0                          
+    0:00:05     351.7      0.00       0.0       0.0                          
+    0:00:05     351.7      0.00       0.0       0.0                          
+    0:00:05     351.7      0.00       0.0       0.0                          
+    0:00:05     351.7      0.00       0.0       0.0                          
+    0:00:05     344.7      0.00       0.0       0.0                          
+    0:00:05     344.7      0.00       0.0       0.0                          
+    0:00:05     344.7      0.00       0.0       0.0                          
+    0:00:05     344.7      0.00       0.0       0.0                          
+    0:00:05     344.7      0.00       0.0       0.0                          
+    0:00:05     344.7      0.00       0.0       0.0                          
+    0:00:05     344.7      0.00       0.0       0.0                          
+    0:00:05     344.7      0.00       0.0       0.0                          
+    0:00:05     344.7      0.00       0.0       0.0                          
+    0:00:05     344.7      0.00       0.0       0.0                          
+    0:00:05     341.8      0.00       0.0       0.0                          
+    0:00:05     341.0      0.00       0.0       0.0                          
+    0:00:05     340.2      0.00       0.0       0.0                          
+    0:00:05     340.2      0.00       0.0       0.0                          
+    0:00:05     340.2      0.00       0.0       0.0                          
+    0:00:05     340.2      0.00       0.0       0.0                          
+    0:00:05     340.2      0.00       0.0       0.0                          
+    0:00:05     340.2      0.00       0.0       0.0                          
+    0:00:05     340.2      0.00       0.0       0.0                          
+    0:00:05     340.2      0.00       0.0       0.0                          
+    0:00:05     340.2      0.00       0.0       0.0                          
+    0:00:05     340.2      0.00       0.0       0.0                          
+    0:00:05     340.2      0.00       0.0       0.0                          
+    0:00:05     340.2      0.00       0.0       0.0                          
+Loading db file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95v125c.db'
+
+  Optimization Complete
+  ---------------------
+1
+report_timing
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Mon Dec 17 11:44:01 2018
+****************************************
+
+Operating Conditions: slow   Library: NangateOpenCellLibrary_ss0p95v125c
+Wire Load Model Mode: top
+
+  Startpoint: rx_link_in[11]
+              (input port clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg[3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    1.71       1.71 f
+  rx_link_in[11] (in)                                     0.00       1.71 f
+  rx/rx_link_in[11] (rx_top)                              0.00       1.71 f
+  rx/check/rx_link_in[11] (rx_checker)                    0.00       1.71 f
+  rx/check/hamming/data[7] (hamming_parity_1)             0.00       1.71 f
+  rx/check/hamming/U4/Z (XOR2_X1)                         0.22       1.93 f
+  rx/check/hamming/U16/ZN (XNOR2_X1)                      0.15       2.08 f
+  rx/check/hamming/U23/ZN (XNOR2_X1)                      0.15       2.23 f
+  rx/check/hamming/parity[3] (hamming_parity_1)           0.00       2.23 f
+  rx/check/U32/ZN (INV_X1)                                0.07       2.30 r
+  rx/check/U29/ZN (NAND2_X1)                              0.05       2.35 f
+  rx/check/U30/ZN (NAND2_X1)                              0.07       2.42 r
+  rx/check/U8/ZN (AND4_X4)                                0.21       2.63 r
+  rx/check/syn_ok (rx_checker)                            0.00       2.63 r
+  rx/fsm/syn_ok (rx_fsm)                                  0.00       2.63 r
+  rx/fsm/U50/ZN (NAND2_X2)                                0.11       2.74 f
+  rx/fsm/U23/ZN (NAND2_X1)                                0.09       2.84 r
+  rx/fsm/U21/ZN (OAI21_X1)                                0.06       2.90 f
+  rx/fsm/rx_data_reg[3]/D (DFFR_X1)                       0.01       2.91 f
+  data arrival time                                                  2.91
+
+  clock clk (rise edge)                                   3.42       3.42
+  clock network delay (ideal)                             0.00       3.42
+  clock uncertainty                                      -0.35       3.07
+  rx/fsm/rx_data_reg[3]/CK (DFFR_X1)                      0.00       3.07 r
+  library setup time                                     -0.16       2.91
+  data required time                                                 2.91
+  --------------------------------------------------------------------------
+  data required time                                                 2.91
+  data arrival time                                                 -2.91
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1
+sh mkdir -p report output
+report_area > ./report/synth_area.rpt
+report_cell > ./report/synth_cells.rpt
+report_qor > ./report/synth_qor.rpt
+report_resources > ./report/synth_resources.rpt
+report_timing -max_paths 10 > ./report/synth_timing.rpt
+report_timing -delay_type min > ./report/synth_hold.rpt
+report_power > ./report/synth_power.rpt
+define_name_rules no_case -case_insensitive
+1
+change_names -rule no_case -hierarchy
+1
+change_names -rule verilog -hierarchy
+1
+set verilogout_no_tri true
+true
+set verilogout_equation false
+false
+write -hierarchy -format verilog -output output/${design}.v
+Writing verilog file '/home/ahesham/ASIC_Project/syn/output/transceiver_top.v'.
+1
+write -hierarchy -format ddc -output output/${design}.ddc
+Writing ddc file 'output/transceiver_top.ddc'.
+1
+write_sdc output/${design}.sdc
+1
+write_sdf output/${design}.sdf
+Information: Annotated 'cell' delays are assumed to include load delay. (UID-282)
+Information: Writing timing information to file '/home/ahesham/ASIC_Project/syn/output/transceiver_top.sdf'. (WT-3)
+1
+set_svf -off
+1
+1
+dc_shell> 
+Memory usage for main task 174 Mbytes.
+Memory usage for this session 174 Mbytes.
+CPU usage for this session 28 seconds ( 0.01 hours ).
+
+Thank you...

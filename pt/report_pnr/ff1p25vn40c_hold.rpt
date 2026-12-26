@@ -1,0 +1,314 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-slack_lesser_than 10.0000
+	-max_paths 10
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Mon Dec 17 11:47:22 2018
+****************************************
+
+
+  Startpoint: rx/fsm/rx_data_reg_0_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_0_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0170     0.0170
+  rx/fsm/rx_data_reg_0_/CK (DFFR_X1)     0.0000     0.0170 r
+  rx/fsm/rx_data_reg_0_/Q (DFFR_X1)      0.0456 &   0.0626 f
+  rx/fsm/U35/ZN (NAND2_X1)               0.0061 &   0.0687 r
+  rx/fsm/U33/ZN (OAI21_X1)               0.0074 &   0.0762 f
+  rx/fsm/rx_data_reg_0_/D (DFFR_X1)      0.0000 &   0.0762 f
+  data arrival time                                 0.0762
+
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0170     0.0170
+  rx/fsm/rx_data_reg_0_/CK (DFFR_X1)                0.0170 r
+  library hold time                      0.0048     0.0219
+  data required time                                0.0219
+  ---------------------------------------------------------------
+  data required time                                0.0219
+  data arrival time                                -0.0762
+  ---------------------------------------------------------------
+  slack (MET)                                       0.0543
+
+
+  Startpoint: rx/fsm/rx_data_reg_7_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_7_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0209     0.0209
+  rx/fsm/rx_data_reg_7_/CK (DFFR_X1)     0.0000     0.0209 r
+  rx/fsm/rx_data_reg_7_/Q (DFFR_X1)      0.0462 &   0.0670 f
+  rx/fsm/U29/ZN (NAND2_X1)               0.0059 &   0.0729 r
+  rx/fsm/U27/ZN (OAI21_X1)               0.0074 &   0.0804 f
+  rx/fsm/rx_data_reg_7_/D (DFFR_X1)      0.0000 &   0.0804 f
+  data arrival time                                 0.0804
+
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0209     0.0209
+  rx/fsm/rx_data_reg_7_/CK (DFFR_X1)                0.0209 r
+  library hold time                      0.0050     0.0259
+  data required time                                0.0259
+  ---------------------------------------------------------------
+  data required time                                0.0259
+  data arrival time                                -0.0804
+  ---------------------------------------------------------------
+  slack (MET)                                       0.0545
+
+
+  Startpoint: rx/fsm/rx_data_reg_10_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_10_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0209     0.0209
+  rx/fsm/rx_data_reg_10_/CK (DFFR_X1)    0.0000     0.0209 r
+  rx/fsm/rx_data_reg_10_/Q (DFFR_X1)     0.0460 &   0.0669 f
+  rx/fsm/U17/ZN (NAND2_X1)               0.0060 &   0.0729 r
+  rx/fsm/U45/ZN (OAI21_X1)               0.0075 &   0.0804 f
+  rx/fsm/rx_data_reg_10_/D (DFFR_X1)     0.0000 &   0.0804 f
+  data arrival time                                 0.0804
+
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0209     0.0209
+  rx/fsm/rx_data_reg_10_/CK (DFFR_X1)               0.0209 r
+  library hold time                      0.0050     0.0259
+  data required time                                0.0259
+  ---------------------------------------------------------------
+  data required time                                0.0259
+  data arrival time                                -0.0804
+  ---------------------------------------------------------------
+  slack (MET)                                       0.0545
+
+
+  Startpoint: rx/fsm/rx_data_reg_1_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_1_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0170     0.0170
+  rx/fsm/rx_data_reg_1_/CK (DFFR_X1)     0.0000     0.0170 r
+  rx/fsm/rx_data_reg_1_/Q (DFFR_X1)      0.0458 &   0.0628 f
+  rx/fsm/U20/ZN (NAND2_X1)               0.0063 &   0.0691 r
+  rx/fsm/U18/ZN (OAI21_X1)               0.0074 &   0.0765 f
+  rx/fsm/rx_data_reg_1_/D (DFFR_X1)      0.0000 &   0.0765 f
+  data arrival time                                 0.0765
+
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0170     0.0170
+  rx/fsm/rx_data_reg_1_/CK (DFFR_X1)                0.0170 r
+  library hold time                      0.0049     0.0219
+  data required time                                0.0219
+  ---------------------------------------------------------------
+  data required time                                0.0219
+  data arrival time                                -0.0765
+  ---------------------------------------------------------------
+  slack (MET)                                       0.0546
+
+
+  Startpoint: rx/fsm/rx_data_reg_5_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_5_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0209     0.0209
+  rx/fsm/rx_data_reg_5_/CK (DFFR_X1)     0.0000     0.0209 r
+  rx/fsm/rx_data_reg_5_/Q (DFFR_X1)      0.0460 &   0.0669 f
+  rx/fsm/U26/ZN (NAND2_X1)               0.0061 &   0.0730 r
+  rx/fsm/U24/ZN (OAI21_X1)               0.0076 &   0.0806 f
+  rx/fsm/rx_data_reg_5_/D (DFFR_X1)      0.0000 &   0.0806 f
+  data arrival time                                 0.0806
+
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0209     0.0209
+  rx/fsm/rx_data_reg_5_/CK (DFFR_X1)                0.0209 r
+  library hold time                      0.0050     0.0259
+  data required time                                0.0259
+  ---------------------------------------------------------------
+  data required time                                0.0259
+  data arrival time                                -0.0806
+  ---------------------------------------------------------------
+  slack (MET)                                       0.0547
+
+
+  Startpoint: rx/fsm/rx_data_reg_2_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_2_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0170     0.0170
+  rx/fsm/rx_data_reg_2_/CK (DFFR_X1)     0.0000     0.0170 r
+  rx/fsm/rx_data_reg_2_/Q (DFFR_X1)      0.0459 &   0.0629 f
+  rx/fsm/U15/ZN (NAND2_X1)               0.0063 &   0.0692 r
+  rx/fsm/U46/ZN (OAI21_X1)               0.0074 &   0.0766 f
+  rx/fsm/rx_data_reg_2_/D (DFFR_X1)      0.0000 &   0.0766 f
+  data arrival time                                 0.0766
+
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0170     0.0170
+  rx/fsm/rx_data_reg_2_/CK (DFFR_X1)                0.0170 r
+  library hold time                      0.0049     0.0219
+  data required time                                0.0219
+  ---------------------------------------------------------------
+  data required time                                0.0219
+  data arrival time                                -0.0766
+  ---------------------------------------------------------------
+  slack (MET)                                       0.0547
+
+
+  Startpoint: rx/fsm/rx_data_reg_4_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_4_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0209     0.0209
+  rx/fsm/rx_data_reg_4_/CK (DFFR_X1)     0.0000     0.0209 r
+  rx/fsm/rx_data_reg_4_/Q (DFFR_X1)      0.0461 &   0.0670 f
+  rx/fsm/U38/ZN (NAND2_X1)               0.0062 &   0.0732 r
+  rx/fsm/U36/ZN (OAI21_X1)               0.0075 &   0.0807 f
+  rx/fsm/rx_data_reg_4_/D (DFFR_X1)      0.0000 &   0.0807 f
+  data arrival time                                 0.0807
+
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0209     0.0209
+  rx/fsm/rx_data_reg_4_/CK (DFFR_X1)                0.0209 r
+  library hold time                      0.0050     0.0259
+  data required time                                0.0259
+  ---------------------------------------------------------------
+  data required time                                0.0259
+  data arrival time                                -0.0807
+  ---------------------------------------------------------------
+  slack (MET)                                       0.0548
+
+
+  Startpoint: rx/fsm/rx_data_reg_3_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_3_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0209     0.0209
+  rx/fsm/rx_data_reg_3_/CK (DFFR_X1)     0.0000     0.0209 r
+  rx/fsm/rx_data_reg_3_/Q (DFFR_X1)      0.0468 &   0.0676 f
+  rx/fsm/U23/ZN (NAND2_X1)               0.0061 &   0.0737 r
+  rx/fsm/U21/ZN (OAI21_X1)               0.0074 &   0.0811 f
+  rx/fsm/rx_data_reg_3_/D (DFFR_X1)      0.0000 &   0.0811 f
+  data arrival time                                 0.0811
+
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0209     0.0209
+  rx/fsm/rx_data_reg_3_/CK (DFFR_X1)                0.0209 r
+  library hold time                      0.0050     0.0259
+  data required time                                0.0259
+  ---------------------------------------------------------------
+  data required time                                0.0259
+  data arrival time                                -0.0811
+  ---------------------------------------------------------------
+  slack (MET)                                       0.0552
+
+
+  Startpoint: rx/fsm/rx_data_reg_6_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_6_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0170     0.0170
+  rx/fsm/rx_data_reg_6_/CK (DFFR_X1)     0.0000     0.0170 r
+  rx/fsm/rx_data_reg_6_/Q (DFFR_X1)      0.0465 &   0.0636 f
+  rx/fsm/U41/ZN (NAND2_X1)               0.0062 &   0.0698 r
+  rx/fsm/U39/ZN (OAI21_X1)               0.0074 &   0.0772 f
+  rx/fsm/rx_data_reg_6_/D (DFFR_X1)      0.0000 &   0.0772 f
+  data arrival time                                 0.0772
+
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0170     0.0170
+  rx/fsm/rx_data_reg_6_/CK (DFFR_X1)                0.0170 r
+  library hold time                      0.0048     0.0219
+  data required time                                0.0219
+  ---------------------------------------------------------------
+  data required time                                0.0219
+  data arrival time                                -0.0772
+  ---------------------------------------------------------------
+  slack (MET)                                       0.0554
+
+
+  Startpoint: rx/fsm/rx_data_reg_8_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_8_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0209     0.0209
+  rx/fsm/rx_data_reg_8_/CK (DFFR_X1)     0.0000     0.0209 r
+  rx/fsm/rx_data_reg_8_/Q (DFFR_X1)      0.0464 &   0.0673 f
+  rx/fsm/U44/ZN (NAND2_X1)               0.0066 &   0.0738 r
+  rx/fsm/U42/ZN (OAI21_X1)               0.0080 &   0.0818 f
+  rx/fsm/rx_data_reg_8_/D (DFFR_X1)      0.0000 &   0.0819 f
+  data arrival time                                 0.0819
+
+  clock clk (rise edge)                  0.0000     0.0000
+  clock network delay (propagated)       0.0209     0.0209
+  rx/fsm/rx_data_reg_8_/CK (DFFR_X1)                0.0209 r
+  library hold time                      0.0050     0.0258
+  data required time                                0.0258
+  ---------------------------------------------------------------
+  data required time                                0.0258
+  data arrival time                                -0.0819
+  ---------------------------------------------------------------
+  slack (MET)                                       0.0560
+
+Warning: report_timing has satisfied the max_paths criteria. There are 71 further endpoints which have paths of interest with slack less than 10 that were not considered when generating this report. (UITE-502)
+
+1

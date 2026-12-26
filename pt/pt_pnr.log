@@ -1,0 +1,115 @@
+
+                            PrimeTime (R)
+           Version G-2012.06-SP2 for RHEL64 -- Aug 30, 2012
+                Copyright (c) 1988-2012 Synopsys, Inc.
+                         ALL RIGHTS RESERVED
+
+This program is proprietary and confidential information of Synopsys, Inc.
+and may be used and disclosed only as authorized in a license agreement
+controlling such use and disclosure.
+
+set period 3.42
+3.42
+set design transceiver_top
+transceiver_top
+set lib_path /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM
+/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM
+set_app_var search_path ". $lib_path"
+. /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM
+sh mkdir -p report_pnr sdf_pnr
+foreach {corner rc} {
+    ss0p95v125c  max
+    ss0p95vn40c  max
+    tt1p1v25c    max
+    ff1p25v0c    min
+    ff1p25vn40c  min
+} {
+    remove_design -all
+    set_app_var link_path "* NangateOpenCellLibrary_$corner.db"
+
+    # netlist after layout, with the real wires
+    read_verilog ../pnr/output/${design}_icc_nopg.v
+    current_design $design
+    link_design
+    read_parasitics -format spef ../pnr/output/$design.spef.$rc
+
+    # same constraints as before layout, with the real clock tree
+    create_clock -name clk -period $period [get_ports clk]
+    set half [expr $period / 2.0]
+    set_input_delay  $half -clock clk [remove_from_collection [all_inputs] [get_ports clk]]
+    set_output_delay $half -clock clk [all_outputs]
+    set_clock_uncertainty -setup 0.35 [get_clocks clk]
+    set_propagated_clock [all_clocks]
+
+    # save the results of this corner
+    redirect report_pnr/${corner}_wires.rpt { report_annotated_parasitics -check }
+    redirect report_pnr/${corner}_check.rpt { check_timing -verbose }
+    redirect report_pnr/${corner}_setup.rpt { report_timing -delay_type max -max_paths 10 -slack_lesser_than 10 -significant_digits 4 }
+    redirect report_pnr/${corner}_hold.rpt { report_timing -delay_type min -max_paths 10 -slack_lesser_than 10 -significant_digits 4 }
+    write_sdf sdf_pnr/${corner}.sdf
+}
+Error: Nothing matched for designs: there are none loaded (SEL-005)
+Loading verilog file '/home/ahesham/ASIC_Project/pnr/output/transceiver_top_icc_nopg.v'
+Loading db file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95v125c.db'
+Linking design transceiver_top...
+Information: Removing 7 unneeded designs..... (LNK-034)
+Information: 111 (82.84%) library cells are unused in library NangateOpenCellLibrary_ss0p95v125c.....
+Information: total 111 library cells are unused.
+Design 'transceiver_top' was successfully linked.
+Information: Log for parasitic commands will be generated in 'parasitics_command.log'. (PARA-107)
+Warning: Merged delay values will be used when writing delays of parallel cell arcs. (SDF-039)
+Removing design 'transceiver_top'...
+Loading verilog file '/home/ahesham/ASIC_Project/pnr/output/transceiver_top_icc_nopg.v'
+Loading db file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db'
+Linking design transceiver_top...
+Information: Removing 7 unneeded designs..... (LNK-034)
+Information: 111 (82.84%) library cells are unused in library NangateOpenCellLibrary_ss0p95vn40c.....
+Information: total 111 library cells are unused.
+Design 'transceiver_top' was successfully linked.
+Information: Log for parasitic commands will be generated in 'parasitics_command.log'. (PARA-107)
+Warning: Merged delay values will be used when writing delays of parallel cell arcs. (SDF-039)
+Removing design 'transceiver_top'...
+Loading verilog file '/home/ahesham/ASIC_Project/pnr/output/transceiver_top_icc_nopg.v'
+Loading db file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_tt1p1v25c.db'
+Linking design transceiver_top...
+Information: Removing 7 unneeded designs..... (LNK-034)
+Information: 111 (82.84%) library cells are unused in library NangateOpenCellLibrary_tt1p1v25c.....
+Information: total 111 library cells are unused.
+Design 'transceiver_top' was successfully linked.
+Information: Log for parasitic commands will be generated in 'parasitics_command.log'. (PARA-107)
+Warning: Merged delay values will be used when writing delays of parallel cell arcs. (SDF-039)
+Removing design 'transceiver_top'...
+Loading verilog file '/home/ahesham/ASIC_Project/pnr/output/transceiver_top_icc_nopg.v'
+Loading db file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ff1p25v0c.db'
+Linking design transceiver_top...
+Information: Removing 7 unneeded designs..... (LNK-034)
+Information: 111 (82.84%) library cells are unused in library NangateOpenCellLibrary_ff1p25v0c.....
+Information: total 111 library cells are unused.
+Design 'transceiver_top' was successfully linked.
+Information: Log for parasitic commands will be generated in 'parasitics_command.log'. (PARA-107)
+Warning: Merged delay values will be used when writing delays of parallel cell arcs. (SDF-039)
+Removing design 'transceiver_top'...
+Loading verilog file '/home/ahesham/ASIC_Project/pnr/output/transceiver_top_icc_nopg.v'
+Loading db file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ff1p25vn40c.db'
+Linking design transceiver_top...
+Information: Removing 7 unneeded designs..... (LNK-034)
+Information: 111 (82.84%) library cells are unused in library NangateOpenCellLibrary_ff1p25vn40c.....
+Information: total 111 library cells are unused.
+Design 'transceiver_top' was successfully linked.
+Information: Log for parasitic commands will be generated in 'parasitics_command.log'. (PARA-107)
+Warning: Merged delay values will be used when writing delays of parallel cell arcs. (SDF-039)
+Information: Defining new variable 'rc'. (CMD-041)
+Information: Defining new variable 'period'. (CMD-041)
+Information: Defining new variable 'lib_path'. (CMD-041)
+Information: Defining new variable 'half'. (CMD-041)
+Information: Defining new variable 'design'. (CMD-041)
+Information: Defining new variable 'corner'. (CMD-041)
+pt_shell> 
+Timing updates: 5 (5 implicit, 0 explicit) (0 incremental, 5 full)
+Noise updates: 0 (0 implicit, 0 explicit) (0 incremental, 0 full)
+Maximum memory usage for this session: 215.24 MB
+CPU usage for this session: 8 seconds 
+Elapsed time for this session: 15 seconds
+Diagnostics summary: 1 error, 20 warnings, 16 informationals
+
+Thank you for using pt_shell!

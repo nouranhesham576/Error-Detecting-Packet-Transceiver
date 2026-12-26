@@ -1,0 +1,33 @@
+Information: Running averaged power analysis... (PWR-601)
+****************************************
+Report : Averaged Power
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Mon Dec 17 11:48:06 2018
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network           2.255e-06 4.047e-07 9.931e-08 2.759e-06 (24.56%)  i
+register                2.483e-07 5.321e-08 2.320e-06 2.621e-06 (23.33%)  
+combinational           5.463e-07 5.208e-07 4.789e-06 5.856e-06 (52.12%)  
+sequential                 0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+
+  Net Switching Power  = 9.786e-07   ( 8.71%)
+  Cell Internal Power  = 3.050e-06   (27.14%)
+  Cell Leakage Power   = 7.208e-06   (64.15%)
+                         ---------
+Total Power            = 1.124e-05  (100.00%)
+
+1

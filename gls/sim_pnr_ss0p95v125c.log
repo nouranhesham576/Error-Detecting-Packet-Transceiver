@@ -1,0 +1,23 @@
+Command: ./simv_pnr -l sim_pnr_ss0p95v125c.log
+Chronologic VCS simulator copyright 1991-2013
+Contains Synopsys proprietary information.
+Compiler version H-2013.06; Runtime version H-2013.06;  Dec 17 11:47 2018
+Doing SDF annotation ...... Done
+[PASS] TC 1 | data=0x5a5 hdr_err=0x0000 pay_err=0x0000
+[PASS] TC 2 | data=0x2c3 hdr_err=0x0000 pay_err=0x0000
+[PASS] TC 3 | data=0x000 hdr_err=0x0000 pay_err=0x0000
+[PASS] TC 4 | data=0x7ff hdr_err=0x0000 pay_err=0x0000
+[PASS] TC 5 | data=0x3aa hdr_err=0x0400 pay_err=0x0000
+[PASS] TC 6 | data=0x3aa hdr_err=0x0002 pay_err=0x0000
+[PASS] TC 7 | data=0x4d2 hdr_err=0x0000 pay_err=0x0080
+[PASS] TC 8 | data=0x4d2 hdr_err=0x0000 pay_err=0x0001
+[PASS] TC 9 | data=0x123 hdr_err=0x4004 pay_err=0x0000
+[PASS] TC 10 | data=0x654 hdr_err=0x0000 pay_err=0x1008
+[PASS] TC 11 | data=0x7eb hdr_err=0x0000 pay_err=0x0000
+Summary: 11 PASSED, 0 FAILED
+$finish called from file "tb_gls.sv", line 118.
+$finish at simulation time               201780
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 201780 ps
+CPU Time:      3.940 seconds;       Data structure size:   0.1Mb
+Mon Dec 17 11:47:53 2018

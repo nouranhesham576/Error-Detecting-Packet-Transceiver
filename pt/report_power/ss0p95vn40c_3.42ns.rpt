@@ -1,0 +1,37 @@
+Warning: Some timing arcs have been disabled for breaking timing loops
+	or because of constant propagation. Use the 'report_disable_timing'
+	command to get the list of these disabled timing arcs. (PTE-003)
+Warning: Neither event file or switching activity data present for power estimation. The command will propagate switching activity values for power calculation.  (PWR-246)
+Information: Running averaged power analysis... (PWR-601)
+****************************************
+Report : Averaged Power
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Mon Dec 17 11:48:04 2018
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network           4.649e-05 8.236e-06 1.686e-08 5.474e-05 (64.57%)  i
+register                5.145e-06 1.103e-06 5.156e-07 6.764e-06 ( 7.98%)  
+combinational           1.127e-05 1.091e-05 1.094e-06 2.328e-05 (27.45%)  
+sequential                 0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+
+  Net Switching Power  = 2.025e-05   (23.89%)
+  Cell Internal Power  = 6.290e-05   (74.19%)
+  Cell Leakage Power   = 1.627e-06   ( 1.92%)
+                         ---------
+Total Power            = 8.478e-05  (100.00%)
+
+1

@@ -1,0 +1,49 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 1
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Mon Dec 17 11:44:01 2018
+****************************************
+
+Operating Conditions: slow   Library: NangateOpenCellLibrary_ss0p95v125c
+Wire Load Model Mode: top
+
+  Startpoint: rx/fsm/rx_data_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg[0]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  rx/fsm/rx_data_reg[0]/CK (DFFR_X1)       0.00       0.00 r
+  rx/fsm/rx_data_reg[0]/Q (DFFR_X1)        0.26       0.26 f
+  rx/fsm/U35/ZN (NAND2_X1)                 0.06       0.33 r
+  rx/fsm/U33/ZN (OAI21_X1)                 0.05       0.38 f
+  rx/fsm/rx_data_reg[0]/D (DFFR_X1)        0.01       0.39 f
+  data arrival time                                   0.39
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  rx/fsm/rx_data_reg[0]/CK (DFFR_X1)       0.00       0.00 r
+  library hold time                        0.00       0.00
+  data required time                                  0.00
+  -----------------------------------------------------------
+  data required time                                  0.00
+  data arrival time                                  -0.39
+  -----------------------------------------------------------
+  slack (MET)                                         0.38
+
+
+1

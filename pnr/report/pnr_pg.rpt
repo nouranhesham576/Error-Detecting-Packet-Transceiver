@@ -1,0 +1,12 @@
+Cell transceiver_top.err existed already. Delete it ...
+Checking [VSS]:
+	There are no floating shapes
+	All the pins are connected.
+	No errors are found.
+Checking [VDD]:
+	There are no floating shapes
+	All the pins are connected.
+	No errors are found.
+Checked 2 nets, 0 have Errors
+Update error cell ...
+1

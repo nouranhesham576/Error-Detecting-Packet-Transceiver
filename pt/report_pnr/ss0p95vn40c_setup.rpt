@@ -1,0 +1,424 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-slack_lesser_than 10.0000
+	-max_paths 10
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Mon Dec 17 11:47:18 2018
+****************************************
+
+
+  Startpoint: tx/TX_FSM/CS_reg_0_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: tx_link_out[0]
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (propagated)                      0.0276     0.0276
+  tx/TX_FSM/CS_reg_0_/CK (DFFR_X1)                      0.0000     0.0276 r
+  tx/TX_FSM/CS_reg_0_/QN (DFFR_X1)                      0.0746 &   0.1021 r
+  tx/TX_FSM/U7/ZN (NAND2_X1)                            0.0475 &   0.1496 f
+  tx/TX_FSM/U17/ZN (OAI21_X1)                           0.0472 &   0.1968 r
+  tx/TX_FSM/data_reg[0] (tx_fsm)                        0.0000 &   0.1968 r
+  tx/HAMM_PAR/data[0] (hamming_parity_0)                0.0000 &   0.1968 r
+  tx/HAMM_PAR/U15/ZN (XNOR2_X1)                         0.0460 &   0.2428 r
+  tx/HAMM_PAR/U3/ZN (NAND2_X1)                          0.0181 &   0.2609 f
+  tx/HAMM_PAR/U1/ZN (OAI21_X1)                          0.0238 &   0.2847 r
+  tx/HAMM_PAR/U6/ZN (XNOR2_X1)                          0.0460 &   0.3307 r
+  tx/HAMM_PAR/U5/ZN (XNOR2_X1)                          0.0382 &   0.3689 r
+  tx/HAMM_PAR/parity[0] (hamming_parity_0)              0.0000 &   0.3689 r
+  tx/tx_link_out[0] (tx_top)                            0.0000 &   0.3689 r
+  tx_link_out[0] (out)                                  0.0000 &   0.3689 r
+  data arrival time                                                0.3689
+
+  clock clk (rise edge)                                 3.4200     3.4200
+  clock network delay (propagated)                      0.0000     3.4200
+  clock uncertainty                                    -0.3500     3.0700
+  output external delay                                -1.7100     1.3600
+  data required time                                               1.3600
+  ------------------------------------------------------------------------------
+  data required time                                               1.3600
+  data arrival time                                               -0.3689
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.9911
+
+
+  Startpoint: tx/TX_FSM/CS_reg_0_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: tx_link_out[3]
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (propagated)                      0.0276     0.0276
+  tx/TX_FSM/CS_reg_0_/CK (DFFR_X1)                      0.0000     0.0276 r
+  tx/TX_FSM/CS_reg_0_/QN (DFFR_X1)                      0.0746 &   0.1021 r
+  tx/TX_FSM/U7/ZN (NAND2_X1)                            0.0475 &   0.1496 f
+  tx/TX_FSM/U17/ZN (OAI21_X1)                           0.0472 &   0.1968 r
+  tx/TX_FSM/data_reg[0] (tx_fsm)                        0.0000 &   0.1968 r
+  tx/HAMM_PAR/data[0] (hamming_parity_0)                0.0000 &   0.1968 r
+  tx/HAMM_PAR/U15/ZN (XNOR2_X1)                         0.0460 &   0.2428 r
+  tx/HAMM_PAR/U3/ZN (NAND2_X1)                          0.0181 &   0.2609 f
+  tx/HAMM_PAR/U1/ZN (OAI21_X1)                          0.0238 &   0.2847 r
+  tx/HAMM_PAR/U11/ZN (XNOR2_X1)                         0.0458 &   0.3305 r
+  tx/HAMM_PAR/U10/ZN (XNOR2_X1)                         0.0367 &   0.3672 r
+  tx/HAMM_PAR/parity[3] (hamming_parity_0)              0.0000 &   0.3672 r
+  tx/tx_link_out[3] (tx_top)                            0.0000 &   0.3672 r
+  tx_link_out[3] (out)                                  0.0000 &   0.3672 r
+  data arrival time                                                0.3672
+
+  clock clk (rise edge)                                 3.4200     3.4200
+  clock network delay (propagated)                      0.0000     3.4200
+  clock uncertainty                                    -0.3500     3.0700
+  output external delay                                -1.7100     1.3600
+  data required time                                               1.3600
+  ------------------------------------------------------------------------------
+  data required time                                               1.3600
+  data arrival time                                               -0.3672
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.9928
+
+
+  Startpoint: tx/TX_FSM/CS_reg_0_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: tx_link_out[2]
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (propagated)                      0.0276     0.0276
+  tx/TX_FSM/CS_reg_0_/CK (DFFR_X1)                      0.0000     0.0276 r
+  tx/TX_FSM/CS_reg_0_/QN (DFFR_X1)                      0.0746 &   0.1021 r
+  tx/TX_FSM/U7/ZN (NAND2_X1)                            0.0475 &   0.1496 f
+  tx/TX_FSM/U15/ZN (OAI21_X1)                           0.0561 &   0.2057 r
+  tx/TX_FSM/data_reg[3] (tx_fsm)                        0.0000 &   0.2057 r
+  tx/HAMM_PAR/data[3] (hamming_parity_0)                0.0000 &   0.2057 r
+  tx/HAMM_PAR/U18/Z (XOR2_X1)                           0.0605 &   0.2662 r
+  tx/HAMM_PAR/U20/ZN (XNOR2_X1)                         0.0451 &   0.3113 r
+  tx/HAMM_PAR/U19/ZN (XNOR2_X1)                         0.0381 &   0.3494 r
+  tx/HAMM_PAR/parity[2] (hamming_parity_0)              0.0000 &   0.3494 r
+  tx/tx_link_out[2] (tx_top)                            0.0000 &   0.3494 r
+  tx_link_out[2] (out)                                  0.0000 &   0.3494 r
+  data arrival time                                                0.3494
+
+  clock clk (rise edge)                                 3.4200     3.4200
+  clock network delay (propagated)                      0.0000     3.4200
+  clock uncertainty                                    -0.3500     3.0700
+  output external delay                                -1.7100     1.3600
+  data required time                                               1.3600
+  ------------------------------------------------------------------------------
+  data required time                                               1.3600
+  data arrival time                                               -0.3494
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.0106
+
+
+  Startpoint: tx/TX_FSM/CS_reg_0_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: tx_link_out[1]
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (propagated)                      0.0276     0.0276
+  tx/TX_FSM/CS_reg_0_/CK (DFFR_X1)                      0.0000     0.0276 r
+  tx/TX_FSM/CS_reg_0_/QN (DFFR_X1)                      0.0746 &   0.1021 r
+  tx/TX_FSM/U7/ZN (NAND2_X1)                            0.0475 &   0.1496 f
+  tx/TX_FSM/U18/ZN (NOR2_X1)                            0.0521 &   0.2017 r
+  tx/TX_FSM/data_reg[4] (tx_fsm)                        0.0000 &   0.2017 r
+  tx/HAMM_PAR/data[4] (hamming_parity_0)                0.0000 &   0.2017 r
+  tx/HAMM_PAR/U12/Z (XOR2_X1)                           0.0611 &   0.2628 r
+  tx/HAMM_PAR/U17/ZN (XNOR2_X1)                         0.0476 &   0.3104 r
+  tx/HAMM_PAR/U16/ZN (XNOR2_X1)                         0.0389 &   0.3493 r
+  tx/HAMM_PAR/parity[1] (hamming_parity_0)              0.0000 &   0.3493 r
+  tx/tx_link_out[1] (tx_top)                            0.0000 &   0.3493 r
+  tx_link_out[1] (out)                                  0.0000 &   0.3493 r
+  data arrival time                                                0.3493
+
+  clock clk (rise edge)                                 3.4200     3.4200
+  clock network delay (propagated)                      0.0000     3.4200
+  clock uncertainty                                    -0.3500     3.0700
+  output external delay                                -1.7100     1.3600
+  data required time                                               1.3600
+  ------------------------------------------------------------------------------
+  data required time                                               1.3600
+  data arrival time                                               -0.3493
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.0107
+
+
+  Startpoint: rx_link_in[10]
+               (input port clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_1_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  1.7100     1.7100 r
+  rx_link_in[10] (in)                                   0.0000 &   1.7100 r
+  rx/rx_link_in[10] (rx_top)                            0.0000 &   1.7100 r
+  rx/check/rx_link_in[10] (rx_checker)                  0.0000 &   1.7100 r
+  rx/check/hamming/data[6] (hamming_parity_1)           0.0000 &   1.7100 r
+  rx/check/hamming/U22/ZN (XNOR2_X1)                    0.0399 &   1.7499 r
+  rx/check/hamming/U11/ZN (XNOR2_X1)                    0.0454 &   1.7952 r
+  rx/check/hamming/U24/ZN (XNOR2_X1)                    0.0400 &   1.8352 r
+  rx/check/hamming/parity[1] (hamming_parity_1)         0.0000 &   1.8352 r
+  rx/check/U27/ZN (XNOR2_X1)                            0.0380 &   1.8732 r
+  rx/check/U8/ZN (AND4_X1)                              0.0749 &   1.9482 r
+  rx/check/syn_ok (rx_checker)                          0.0000 &   1.9482 r
+  rx/fsm/syn_ok (rx_fsm)                                0.0000 &   1.9482 r
+  rx/fsm/U50/ZN (NAND2_X1)                              0.0486 &   1.9967 f
+  rx/fsm/U20/ZN (NAND2_X1)                              0.0291 &   2.0258 r
+  rx/fsm/U18/ZN (OAI21_X1)                              0.0193 &   2.0452 f
+  rx/fsm/rx_data_reg_1_/D (DFFR_X1)                     0.0000 &   2.0452 f
+  data arrival time                                                2.0452
+
+  clock clk (rise edge)                                 3.4200     3.4200
+  clock network delay (propagated)                      0.0283     3.4483
+  clock uncertainty                                    -0.3500     3.0983
+  rx/fsm/rx_data_reg_1_/CK (DFFR_X1)                               3.0983 r
+  library setup time                                   -0.0291     3.0692
+  data required time                                               3.0692
+  ------------------------------------------------------------------------------
+  data required time                                               3.0692
+  data arrival time                                               -2.0452
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.0240
+
+
+  Startpoint: rx_link_in[10]
+               (input port clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_0_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  1.7100     1.7100 r
+  rx_link_in[10] (in)                                   0.0000 &   1.7100 r
+  rx/rx_link_in[10] (rx_top)                            0.0000 &   1.7100 r
+  rx/check/rx_link_in[10] (rx_checker)                  0.0000 &   1.7100 r
+  rx/check/hamming/data[6] (hamming_parity_1)           0.0000 &   1.7100 r
+  rx/check/hamming/U22/ZN (XNOR2_X1)                    0.0399 &   1.7499 r
+  rx/check/hamming/U11/ZN (XNOR2_X1)                    0.0454 &   1.7952 r
+  rx/check/hamming/U24/ZN (XNOR2_X1)                    0.0400 &   1.8352 r
+  rx/check/hamming/parity[1] (hamming_parity_1)         0.0000 &   1.8352 r
+  rx/check/U27/ZN (XNOR2_X1)                            0.0380 &   1.8732 r
+  rx/check/U8/ZN (AND4_X1)                              0.0749 &   1.9482 r
+  rx/check/syn_ok (rx_checker)                          0.0000 &   1.9482 r
+  rx/fsm/syn_ok (rx_fsm)                                0.0000 &   1.9482 r
+  rx/fsm/U50/ZN (NAND2_X1)                              0.0486 &   1.9967 f
+  rx/fsm/U35/ZN (NAND2_X1)                              0.0288 &   2.0256 r
+  rx/fsm/U33/ZN (OAI21_X1)                              0.0194 &   2.0450 f
+  rx/fsm/rx_data_reg_0_/D (DFFR_X1)                     0.0000 &   2.0450 f
+  data arrival time                                                2.0450
+
+  clock clk (rise edge)                                 3.4200     3.4200
+  clock network delay (propagated)                      0.0283     3.4483
+  clock uncertainty                                    -0.3500     3.0983
+  rx/fsm/rx_data_reg_0_/CK (DFFR_X1)                               3.0983 r
+  library setup time                                   -0.0291     3.0691
+  data required time                                               3.0691
+  ------------------------------------------------------------------------------
+  data required time                                               3.0691
+  data arrival time                                               -2.0450
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.0241
+
+
+  Startpoint: rx_link_in[10]
+               (input port clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_2_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  1.7100     1.7100 r
+  rx_link_in[10] (in)                                   0.0000 &   1.7100 r
+  rx/rx_link_in[10] (rx_top)                            0.0000 &   1.7100 r
+  rx/check/rx_link_in[10] (rx_checker)                  0.0000 &   1.7100 r
+  rx/check/hamming/data[6] (hamming_parity_1)           0.0000 &   1.7100 r
+  rx/check/hamming/U22/ZN (XNOR2_X1)                    0.0399 &   1.7499 r
+  rx/check/hamming/U11/ZN (XNOR2_X1)                    0.0454 &   1.7952 r
+  rx/check/hamming/U24/ZN (XNOR2_X1)                    0.0400 &   1.8352 r
+  rx/check/hamming/parity[1] (hamming_parity_1)         0.0000 &   1.8352 r
+  rx/check/U27/ZN (XNOR2_X1)                            0.0380 &   1.8732 r
+  rx/check/U8/ZN (AND4_X1)                              0.0749 &   1.9482 r
+  rx/check/syn_ok (rx_checker)                          0.0000 &   1.9482 r
+  rx/fsm/syn_ok (rx_fsm)                                0.0000 &   1.9482 r
+  rx/fsm/U7/ZN (NAND2_X1)                               0.0477 &   1.9959 f
+  rx/fsm/U15/ZN (NAND2_X1)                              0.0284 &   2.0243 r
+  rx/fsm/U46/ZN (OAI21_X1)                              0.0193 &   2.0436 f
+  rx/fsm/rx_data_reg_2_/D (DFFR_X1)                     0.0000 &   2.0436 f
+  data arrival time                                                2.0436
+
+  clock clk (rise edge)                                 3.4200     3.4200
+  clock network delay (propagated)                      0.0283     3.4483
+  clock uncertainty                                    -0.3500     3.0983
+  rx/fsm/rx_data_reg_2_/CK (DFFR_X1)                               3.0983 r
+  library setup time                                   -0.0296     3.0687
+  data required time                                               3.0687
+  ------------------------------------------------------------------------------
+  data required time                                               3.0687
+  data arrival time                                               -2.0436
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.0251
+
+
+  Startpoint: rx_link_in[10]
+               (input port clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_9_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  1.7100     1.7100 r
+  rx_link_in[10] (in)                                   0.0000 &   1.7100 r
+  rx/rx_link_in[10] (rx_top)                            0.0000 &   1.7100 r
+  rx/check/rx_link_in[10] (rx_checker)                  0.0000 &   1.7100 r
+  rx/check/hamming/data[6] (hamming_parity_1)           0.0000 &   1.7100 r
+  rx/check/hamming/U22/ZN (XNOR2_X1)                    0.0399 &   1.7499 r
+  rx/check/hamming/U11/ZN (XNOR2_X1)                    0.0454 &   1.7952 r
+  rx/check/hamming/U24/ZN (XNOR2_X1)                    0.0400 &   1.8352 r
+  rx/check/hamming/parity[1] (hamming_parity_1)         0.0000 &   1.8352 r
+  rx/check/U27/ZN (XNOR2_X1)                            0.0380 &   1.8732 r
+  rx/check/U8/ZN (AND4_X1)                              0.0749 &   1.9482 r
+  rx/check/syn_ok (rx_checker)                          0.0000 &   1.9482 r
+  rx/fsm/syn_ok (rx_fsm)                                0.0000 &   1.9482 r
+  rx/fsm/U50/ZN (NAND2_X1)                              0.0486 &   1.9967 f
+  rx/fsm/U32/ZN (NAND2_X1)                              0.0283 &   2.0251 r
+  rx/fsm/U30/ZN (OAI21_X1)                              0.0214 &   2.0464 f
+  rx/fsm/rx_data_reg_9_/D (DFFR_X1)                     0.0001 &   2.0465 f
+  data arrival time                                                2.0465
+
+  clock clk (rise edge)                                 3.4200     3.4200
+  clock network delay (propagated)                      0.0341     3.4541
+  clock uncertainty                                    -0.3500     3.1041
+  rx/fsm/rx_data_reg_9_/CK (DFFR_X1)                               3.1041 r
+  library setup time                                   -0.0293     3.0749
+  data required time                                               3.0749
+  ------------------------------------------------------------------------------
+  data required time                                               3.0749
+  data arrival time                                               -2.0465
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.0284
+
+
+  Startpoint: rx_link_in[10]
+               (input port clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_8_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  1.7100     1.7100 r
+  rx_link_in[10] (in)                                   0.0000 &   1.7100 r
+  rx/rx_link_in[10] (rx_top)                            0.0000 &   1.7100 r
+  rx/check/rx_link_in[10] (rx_checker)                  0.0000 &   1.7100 r
+  rx/check/hamming/data[6] (hamming_parity_1)           0.0000 &   1.7100 r
+  rx/check/hamming/U22/ZN (XNOR2_X1)                    0.0399 &   1.7499 r
+  rx/check/hamming/U11/ZN (XNOR2_X1)                    0.0454 &   1.7952 r
+  rx/check/hamming/U24/ZN (XNOR2_X1)                    0.0400 &   1.8352 r
+  rx/check/hamming/parity[1] (hamming_parity_1)         0.0000 &   1.8352 r
+  rx/check/U27/ZN (XNOR2_X1)                            0.0380 &   1.8732 r
+  rx/check/U8/ZN (AND4_X1)                              0.0749 &   1.9482 r
+  rx/check/syn_ok (rx_checker)                          0.0000 &   1.9482 r
+  rx/fsm/syn_ok (rx_fsm)                                0.0000 &   1.9482 r
+  rx/fsm/U7/ZN (NAND2_X1)                               0.0477 &   1.9959 f
+  rx/fsm/U44/ZN (NAND2_X1)                              0.0291 &   2.0250 r
+  rx/fsm/U42/ZN (OAI21_X1)                              0.0205 &   2.0456 f
+  rx/fsm/rx_data_reg_8_/D (DFFR_X1)                     0.0000 &   2.0456 f
+  data arrival time                                                2.0456
+
+  clock clk (rise edge)                                 3.4200     3.4200
+  clock network delay (propagated)                      0.0341     3.4541
+  clock uncertainty                                    -0.3500     3.1041
+  rx/fsm/rx_data_reg_8_/CK (DFFR_X1)                               3.1041 r
+  library setup time                                   -0.0294     3.0748
+  data required time                                               3.0748
+  ------------------------------------------------------------------------------
+  data required time                                               3.0748
+  data arrival time                                               -2.0456
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.0292
+
+
+  Startpoint: rx_link_in[10]
+               (input port clocked by clk)
+  Endpoint: rx/fsm/rx_data_reg_4_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  1.7100     1.7100 r
+  rx_link_in[10] (in)                                   0.0000 &   1.7100 r
+  rx/rx_link_in[10] (rx_top)                            0.0000 &   1.7100 r
+  rx/check/rx_link_in[10] (rx_checker)                  0.0000 &   1.7100 r
+  rx/check/hamming/data[6] (hamming_parity_1)           0.0000 &   1.7100 r
+  rx/check/hamming/U22/ZN (XNOR2_X1)                    0.0399 &   1.7499 r
+  rx/check/hamming/U11/ZN (XNOR2_X1)                    0.0454 &   1.7952 r
+  rx/check/hamming/U24/ZN (XNOR2_X1)                    0.0400 &   1.8352 r
+  rx/check/hamming/parity[1] (hamming_parity_1)         0.0000 &   1.8352 r
+  rx/check/U27/ZN (XNOR2_X1)                            0.0380 &   1.8732 r
+  rx/check/U8/ZN (AND4_X1)                              0.0749 &   1.9482 r
+  rx/check/syn_ok (rx_checker)                          0.0000 &   1.9482 r
+  rx/fsm/syn_ok (rx_fsm)                                0.0000 &   1.9482 r
+  rx/fsm/U50/ZN (NAND2_X1)                              0.0486 &   1.9967 f
+  rx/fsm/U38/ZN (NAND2_X1)                              0.0289 &   2.0257 r
+  rx/fsm/U36/ZN (OAI21_X1)                              0.0195 &   2.0451 f
+  rx/fsm/rx_data_reg_4_/D (DFFR_X1)                     0.0000 &   2.0451 f
+  data arrival time                                                2.0451
+
+  clock clk (rise edge)                                 3.4200     3.4200
+  clock network delay (propagated)                      0.0341     3.4541
+  clock uncertainty                                    -0.3500     3.1041
+  rx/fsm/rx_data_reg_4_/CK (DFFR_X1)                               3.1041 r
+  library setup time                                   -0.0290     3.0751
+  data required time                                               3.0751
+  ------------------------------------------------------------------------------
+  data required time                                               3.0751
+  data arrival time                                               -2.0451
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      1.0300
+
+Warning: report_timing has satisfied the max_paths criteria. There are 72 further endpoints which have paths of interest with slack less than 10 that were not considered when generating this report. (UITE-502)
+
+1

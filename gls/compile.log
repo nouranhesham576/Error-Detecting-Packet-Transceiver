@@ -1,0 +1,495 @@
+Command: vcs -sverilog -debug_all +neg_tchk -timescale=1ns/1ps -o simv -sdf max:tb_top.transceiver_dut:../pt/sdf/ss0p95v125c.sdf \
+/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Verilog/NangateOpenCellLibrary.v \
+../syn/output/transceiver_top.v ../rtl/transceiver_pkg.sv tb_gls.sv -l compile.log \
+
+                         Chronologic VCS (TM)
+            Version H-2013.06 -- Mon Dec 17 11:44:37 2018
+               Copyright (c) 1991-2013 by Synopsys Inc.
+                         ALL RIGHTS RESERVED
+
+This program is proprietary and confidential information of Synopsys Inc.
+and may be used and disclosed only as authorized in a license agreement
+controlling such use and disclosure.
+
+Parsing design file '/home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Verilog/NangateOpenCellLibrary.v'
+Parsing design file '../syn/output/transceiver_top.v'
+Parsing design file '../rtl/transceiver_pkg.sv'
+Parsing design file 'tb_gls.sv'
+Top Level Modules:
+       AND2_X4
+       AND3_X2
+       AND3_X4
+       AND4_X2
+       ANTENNA_X1
+       AOI211_X1
+       AOI211_X2
+       AOI211_X4
+       AOI21_X1
+       AOI21_X2
+       AOI21_X4
+       AOI221_X1
+       AOI221_X2
+       AOI221_X4
+       AOI222_X1
+       AOI222_X2
+       AOI222_X4
+       AOI22_X2
+       AOI22_X4
+       BUF_X16
+       BUF_X2
+       BUF_X32
+       BUF_X4
+       BUF_X8
+       CLKBUF_X1
+       CLKBUF_X2
+       CLKBUF_X3
+       CLKGATETST_X1
+       CLKGATETST_X2
+       CLKGATETST_X4
+       CLKGATETST_X8
+       CLKGATE_X1
+       CLKGATE_X2
+       CLKGATE_X4
+       CLKGATE_X8
+       DFFRS_X1
+       DFFRS_X2
+       DFFR_X2
+       DFFS_X1
+       DFFS_X2
+       DFF_X1
+       DFF_X2
+       DLH_X1
+       DLH_X2
+       DLL_X1
+       DLL_X2
+       FA_X1
+       FILLCELL_X1
+       FILLCELL_X2
+       FILLCELL_X4
+       FILLCELL_X8
+       FILLCELL_X16
+       FILLCELL_X32
+       HA_X1
+       INV_X16
+       INV_X2
+       INV_X32
+       INV_X4
+       INV_X8
+       LOGIC0_X1
+       LOGIC1_X1
+       MUX2_X1
+       MUX2_X2
+       NAND2_X4
+       NAND3_X2
+       NAND3_X4
+       NAND4_X2
+       NAND4_X4
+       NOR2_X2
+       NOR2_X4
+       NOR3_X2
+       NOR3_X4
+       NOR4_X2
+       NOR4_X4
+       OAI211_X1
+       OAI211_X2
+       OAI211_X4
+       OAI21_X2
+       OAI21_X4
+       OAI221_X1
+       OAI221_X2
+       OAI221_X4
+       OAI222_X1
+       OAI222_X2
+       OAI222_X4
+       OAI22_X1
+       OAI22_X2
+       OAI22_X4
+       OAI33_X1
+       OR2_X2
+       OR2_X4
+       OR3_X2
+       OR3_X4
+       OR4_X1
+       OR4_X2
+       OR4_X4
+       SDFFRS_X1
+       SDFFRS_X2
+       SDFFR_X2
+       SDFFS_X1
+       SDFFS_X2
+       SDFF_X1
+       SDFF_X2
+       TBUF_X1
+       TBUF_X16
+       TBUF_X2
+       TBUF_X4
+       TBUF_X8
+       TINV_X1
+       TLAT_X1
+       XOR2_X2
+       tb_top
+TimeScale is 1 ns / 1 ps
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 217: DFFR_X1 cs_reg_1_( .D (n17),  .CK 
+  (clock),  .RN (rst_n),  .QN (n31));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 218: DFFR_X1 rx_data_reg_10_( .D (n48),  
+  .CK (clock),  .RN (rst_n),  .Q (rx_data[10]));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 221: DFFR_X1 rx_data_reg_6_( .D (n44),  
+  .CK (clock),  .RN (rst_n),  .Q (rx_data[6]));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 222: DFFR_X1 rx_data_reg_7_( .D (n45),  
+  .CK (clock),  .RN (rst_n),  .Q (rx_data[7]));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 223: DFFR_X1 rx_data_reg_4_( .D (n42),  
+  .CK (clock),  .RN (rst_n),  .Q (rx_data[4]));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 224: DFFR_X1 rx_data_reg_3_( .D (n41),  
+  .CK (clock),  .RN (rst_n),  .Q (rx_data[3]));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 225: DFFR_X1 rx_data_reg_2_( .D (n40),  
+  .CK (clock),  .RN (rst_n),  .Q (rx_data[2]));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 226: DFFR_X1 rx_data_reg_8_( .D (n46),  
+  .CK (clock),  .RN (rst_n),  .Q (rx_data[8]));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 227: DFFR_X1 rx_data_reg_9_( .D (n47),  
+  .CK (clock),  .RN (rst_n),  .Q (rx_data[9]));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 228: DFFR_X1 rx_data_reg_5_( .D (n43),  
+  .CK (clock),  .RN (rst_n),  .Q (rx_data[5]));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 229: DFFR_X1 rx_data_reg_1_( .D (n39),  
+  .CK (clock),  .RN (rst_n),  .Q (rx_data[1]));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 230: DFFR_X1 rx_data_reg_0_( .D (n38),  
+  .CK (clock),  .RN (rst_n),  .Q (rx_data[0]));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 231: DFFR_X1 rx_valid_reg( .D (N35),  .CK
+  (clock),  .RN (rst_n),  .Q (rx_valid));
+  
+
+
+Warning-[TFIPC] Too few instance port connections
+  The following instance has fewer port connections than the module definition
+  "../syn/output/transceiver_top.v", 232: DFFR_X1 rx_ERROR_reg( .D (N36),  .CK
+  (clock),  .RN (rst_n),  .Q (rx_ERROR));
+  
+
+
+   ***   $sdf_annotate() version 1.2R
+   ***    SDF file: "../pt/sdf/ss0p95v125c.sdf"
+   ***    Annotation scope: tb_top.transceiver_dut
+   ***    MTM selection: "MAXIMUM"
+   ***    No SCALE FACTORS argument specified
+   ***    No SCALE TYPE argument specified
+   ***    SCALE FACTORS defaulted to "1.0:1.0:1.0":
+   ***    SCALE TYPE defaulted to: "FROM_MTM"
+   ***    Turnoff delay: "FROM_FILE"
+   ***    Approximation (mipd) policy: "MAXIMUM"
+
+   ***    SDF annotation begin: Mon Dec 17 11:44:47 2018
+
+
+SDF Info: +pulse_r/100, +pulse_e/100 in effect
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../pt/sdf/ss0p95v125c.sdf, 3579
+module: DFFR_X1, "instance: tb_top.transceiver_dut.rx.fsm.rx_ERROR_reg"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../pt/sdf/ss0p95v125c.sdf, 3640
+module: DFFR_X1, "instance: tb_top.transceiver_dut.rx.fsm.rx_data_reg_7_"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../pt/sdf/ss0p95v125c.sdf, 3669
+module: DFFR_X1, "instance: tb_top.transceiver_dut.rx.fsm.rx_data_reg_2_"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../pt/sdf/ss0p95v125c.sdf, 3804
+module: DFFR_X1, "instance: tb_top.transceiver_dut.rx.fsm.rx_data_reg_5_"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../pt/sdf/ss0p95v125c.sdf, 3833
+module: DFFR_X1, "instance: tb_top.transceiver_dut.rx.fsm.rx_data_reg_0_"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../pt/sdf/ss0p95v125c.sdf, 3922
+module: DFFR_X1, "instance: tb_top.transceiver_dut.rx.fsm.cs_reg_0_"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../pt/sdf/ss0p95v125c.sdf, 3951
+module: DFFR_X1, "instance: tb_top.transceiver_dut.rx.fsm.rx_data_reg_8_"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../pt/sdf/ss0p95v125c.sdf, 3980
+module: DFFR_X1, "instance: tb_top.transceiver_dut.rx.fsm.rx_data_reg_3_"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../pt/sdf/ss0p95v125c.sdf, 4041
+module: DFFR_X1, "instance: tb_top.transceiver_dut.rx.fsm.rx_data_reg_10_"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+All future warnings not reported; use +sdfverbose to report them.
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../pt/sdf/ss0p95v125c.sdf, 4147
+module: DFFR_X1, "instance: tb_top.transceiver_dut.rx.fsm.rx_data_reg_6_"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+          Total errors: 0
+          Total warnings: 28
+   ***    SDF annotation completed: Mon Dec 17 11:44:47 2018
+
+
+Notice: Ports coerced to inout, use -notice for details
+Starting vcs inline pass...
+146 modules and 30 UDPs read.
+recompiling module SdfDummyMod
+recompiling module AND2_X1
+recompiling module AND2_X2
+recompiling module AND2_X4
+recompiling module AND3_X1
+recompiling module AND3_X2
+recompiling module AND3_X4
+recompiling module AND4_X1
+recompiling module AND4_X2
+recompiling module AND4_X4
+recompiling module ANTENNA_X1
+recompiling module AOI211_X1
+recompiling module AOI211_X2
+recompiling module AOI211_X4
+recompiling module AOI21_X1
+recompiling module AOI21_X2
+recompiling module AOI21_X4
+recompiling module AOI221_X1
+recompiling module AOI221_X2
+recompiling module AOI221_X4
+recompiling module AOI222_X1
+recompiling module AOI222_X2
+recompiling module AOI222_X4
+recompiling module AOI22_X1
+recompiling module AOI22_X2
+recompiling module AOI22_X4
+recompiling module BUF_X1
+recompiling module BUF_X16
+recompiling module BUF_X2
+recompiling module BUF_X32
+recompiling module BUF_X4
+recompiling module BUF_X8
+recompiling module CLKBUF_X1
+recompiling module CLKBUF_X2
+recompiling module CLKBUF_X3
+recompiling module CLKGATETST_X1
+recompiling module CLKGATETST_X2
+recompiling module CLKGATETST_X4
+recompiling module CLKGATETST_X8
+recompiling module CLKGATE_X1
+recompiling module CLKGATE_X2
+recompiling module CLKGATE_X4
+recompiling module CLKGATE_X8
+recompiling module DFFRS_X1
+recompiling module DFFRS_X2
+recompiling module DFFR_X1
+recompiling module DFFR_X2
+recompiling module DFFS_X1
+50 of 147 modules done
+recompiling module DFFS_X2
+recompiling module DFF_X1
+recompiling module DFF_X2
+recompiling module DLH_X1
+recompiling module DLH_X2
+recompiling module DLL_X1
+recompiling module DLL_X2
+recompiling module FA_X1
+recompiling module FILLCELL_X1
+recompiling module FILLCELL_X2
+recompiling module FILLCELL_X4
+recompiling module FILLCELL_X8
+recompiling module FILLCELL_X16
+recompiling module FILLCELL_X32
+recompiling module HA_X1
+recompiling module INV_X1
+recompiling module INV_X16
+recompiling module INV_X2
+recompiling module INV_X32
+recompiling module INV_X4
+recompiling module INV_X8
+recompiling module LOGIC0_X1
+recompiling module LOGIC1_X1
+recompiling module MUX2_X1
+recompiling module MUX2_X2
+recompiling module NAND2_X1
+recompiling module NAND2_X2
+recompiling module NAND2_X4
+recompiling module NAND3_X1
+recompiling module NAND3_X2
+recompiling module NAND3_X4
+recompiling module NAND4_X1
+recompiling module NAND4_X2
+recompiling module NAND4_X4
+recompiling module NOR2_X1
+recompiling module NOR2_X2
+recompiling module NOR2_X4
+recompiling module NOR3_X1
+recompiling module NOR3_X2
+recompiling module NOR3_X4
+recompiling module NOR4_X1
+recompiling module NOR4_X2
+recompiling module NOR4_X4
+recompiling module OAI211_X1
+recompiling module OAI211_X2
+recompiling module OAI211_X4
+recompiling module OAI21_X1
+recompiling module OAI21_X2
+recompiling module OAI21_X4
+recompiling module OAI221_X1
+100 of 147 modules done
+recompiling module OAI221_X2
+recompiling module OAI221_X4
+recompiling module OAI222_X1
+recompiling module OAI222_X2
+recompiling module OAI222_X4
+recompiling module OAI22_X1
+recompiling module OAI22_X2
+recompiling module OAI22_X4
+recompiling module OAI33_X1
+recompiling module OR2_X1
+recompiling module OR2_X2
+recompiling module OR2_X4
+recompiling module OR3_X1
+recompiling module OR3_X2
+recompiling module OR3_X4
+recompiling module OR4_X1
+recompiling module OR4_X2
+recompiling module OR4_X4
+recompiling module SDFFRS_X1
+recompiling module SDFFRS_X2
+recompiling module SDFFR_X1
+recompiling module SDFFR_X2
+recompiling module SDFFS_X1
+recompiling module SDFFS_X2
+recompiling module SDFF_X1
+recompiling module SDFF_X2
+recompiling module TBUF_X1
+recompiling module TBUF_X16
+recompiling module TBUF_X2
+recompiling module TBUF_X4
+recompiling module TBUF_X8
+recompiling module TINV_X1
+recompiling module TLAT_X1
+recompiling module XNOR2_X1
+recompiling module XNOR2_X2
+recompiling module XOR2_X1
+recompiling module XOR2_X2
+recompiling module tx_fsm
+recompiling module hamming_parity_0
+recompiling module tx_top
+recompiling module hamming_parity_1
+recompiling module rx_checker
+recompiling module rx_fsm
+recompiling module rx_top
+recompiling module transceiver_top
+recompiling package transceiver_pkg
+recompiling module tb_top
+All of 147 modules done
+make[1]: Entering directory `/home/ahesham/ASIC_Project/gls/csrc'
+if [ -x ../simv ]; then chmod -x ../simv; fi
+g++  -o ../simv  -melf_i386 -m32    -Wl,-whole-archive    -Wl,-no-whole-archive  \
+_vcsobj_1_1.o  5NrI_d.o 5NrIB_d.o SIM_l.o     rmapats_mop.o rmapats.o       /usr/synopsys/H-2013.06/linux/lib/libzerosoft_rt_stubs.so \
+/usr/synopsys/H-2013.06/linux/lib/libvirsim.so /usr/synopsys/H-2013.06/linux/lib/librterrorinf.so \
+/usr/synopsys/H-2013.06/linux/lib/libsnpsmalloc.so     /usr/synopsys/H-2013.06/linux/lib/libvcsnew.so \
+/usr/synopsys/H-2013.06/linux/lib/libvcsucli.so /usr/synopsys/H-2013.06/linux/lib/libuclinative.so \
+/usr/synopsys/H-2013.06/linux/lib/vcs_save_restore_new.o /usr/synopsys/H-2013.06/linux/lib/ctype-stubs_32.a \
+-ldl -lm  -lc -lpthread -ldl 
+../simv up to date
+make[1]: Leaving directory `/home/ahesham/ASIC_Project/gls/csrc'
+CPU time: 7.178 seconds to compile + 4.759 seconds to elab + .485 seconds to link

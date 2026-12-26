@@ -1,0 +1,46 @@
+Information: Derived library resistance unit is 999.999939 Kohm (Time unit is 1 ns, and Capacitance unit is 0.001000 pF). (DES-028)
+
+****************************************
+Report : read_parasitics /home/ahesham/ASIC_Project/pnr/output/transceiver_top.spef.min
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Tue Dec 25 17:08:47 2018
+****************************************
+
+        0 error(s)
+        Format is SPEF
+        Annotated nets                   :          244
+        Annotated capacitances           :         3931
+        Annotated resistances            :         3699
+        Reduced coupling capacitances    :            0
+        Annotated PI models              :            0
+        Annotated Elmore delays          :            0
+
+1
+****************************************
+Report : annotated_parasitics
+	-check
+	-internal_nets
+	-boundary_nets
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Tue Dec 25 17:08:47 2018
+****************************************
+
+                    |         |         |         |   RC    |   Not   |
+Net Type            |  Total  | Lumped  |  RC pi  | network |Annotated|
+--------------------+---------+---------+---------+---------+---------+
+Internal nets       |         |         |         |         |         |
+  - Pin to pin nets |     189 |       0 |       0 |     186 |       3 |
+  - Driverless nets |       0 |       0 |       0 |       0 |       0 |
+  - Loadless nets   |       0 |       0 |       0 |       0 |       0 |
+--------------------+---------+---------+---------+---------+---------+
+Boundary/port nets  |         |         |         |         |         |
+  - Pin to pin nets |      58 |       0 |       0 |      58 |       0 |
+  - Driverless nets |       0 |       0 |       0 |       0 |       0 |
+  - Loadless nets   |       0 |       0 |       0 |       0 |       0 |
+--------------------+---------+---------+---------+---------+---------+
+                    |     247 |       0 |       0 |     244 |       3 |
+
+1
+1
